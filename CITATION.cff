@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata in this file."
+type: software
+title: "Harbor Branch Plankton Classification"
+authors:
+  - family-names: Womack
+    given-names: Jon
+  - family-names: Dass
+    given-names: Sumit
+  - family-names: Bennett
+    given-names: Madison E.
+  - family-names: Nayak
+    given-names: Aditya R.
+repository-code: "https://github.com/jonwomack/HBOI-deep-learning-plankton-classification"
+license: MIT

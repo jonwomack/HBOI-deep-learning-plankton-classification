@@ -1,0 +1,16 @@
+{
+  "accuracy": 0.9256152785981493,
+  "balanced_accuracy": 0.9170138777395546,
+  "best_epoch": 41,
+  "best_validation_balanced_accuracy": 0.8937193911153137,
+  "cap": 2048,
+  "loss": 0.24503588754374853,
+  "macro_f1": 0.8432245802559458,
+  "macro_precision": 0.8085509134151089,
+  "macro_recall": 0.9170138777395546,
+  "seed": 42,
+  "test_samples": 25395,
+  "weighted_f1": 0.9313289955222696,
+  "weighted_precision": 0.9431876279115093,
+  "weighted_recall": 0.9256152785981493
+}
